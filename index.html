@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para ti</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<audio id="music" loop>
+    <source src="audio/New Home (Slowed).mp3" type="audio/mpeg">
+</audio>
+
+<section id="intro" class="screen active">
+
+    <div class="content">
+
+        <h1>Para ti.</h1>
+
+        <p>
+            Hay algo que necesitaba decirte.
+        </p>
+
+        <button id="startButton">
+            Abrir carta
+        </button>
+
+    </div>
+
+</section>
+
+
+<section id="letterScreen" class="screen">
+
+    <div class="letter">
+
+        <div id="typedText"></div>
+
+    </div>
+
+</section>
+
+
+<section id="endScreen" class="screen">
+
+    <div class="content">
+
+        <h2>Gracias por leerme.</h2>
+
+        <div class="rose-wrapper">
+
+            <svg class="rose" viewBox="0 0 220 420">
+
+                <path class="stem"
+                    d="M110 390 L110 170"/>
+
+                <path class="leaf leaf-left"
+                    d="M110 270
+                       C70 245 70 210 110 225"/>
+
+                <path class="leaf leaf-right"
+                    d="M110 235
+                       C150 215 150 180 110 195"/>
+
+                <path class="petal petal1"
+                    d="M110 170
+                       C88 145 90 115 110 100
+                       C130 115 132 145 110 170Z"/>
+
+                <path class="petal petal2"
+                    d="M110 170
+                       C70 155 65 120 95 105
+                       C115 118 120 150 110 170Z"/>
+
+                <path class="petal petal3"
+                    d="M110 170
+                       C150 155 155 120 125 105
+                       C105 118 100 150 110 170Z"/>
+
+                <path class="petal petal4"
+                    d="M110 155
+                       C92 138 98 108 110 95
+                       C122 108 128 138 110 155Z"/>
+
+            </svg>
+
+        </div>
+
+        <button id="restartButton">
+            Volver a leer
+        </button>
+
+    </div>
+
+</section>
+<script>
+
+const carta = `Hola.
+
+Perdón por no haber respondido este correo antes, pero la verdad es que me gustaba tenerlo ahí, porque cada vez que prendía mi celular lo podía ver, y me hacía mucha ilusión porque era como esa pequeña prueba de que me amabas.
+
+Y sí, fui cobarde, pero ya no lo quiero ser más. No pretendo cambiar tu opinión, solo necesitaba decirte esto. Porque lo que siento por ti es muy intenso y aunque aún me da algo de miedo me gustaría saber que al menos fui capaz de hacer todo lo que estuvo al alcance de mis manos para poder expresarte todo lo que siento por ti.
+
+Porque en serio no pasa un día en que no piense en ti. No existe lugar en la tierra en el que quiera estar si no es contigo. No hay paisaje bello si a la vez no puedo ver tu rostro.
+
+Y haría lo que fuera para que el día que cuente nuestra historia, no tenga que verte como un recuerdo, sino poder tenerte a mi lado y saber que tú también estás conmigo.`;
+
+</script>
+
+<script src="stars.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
